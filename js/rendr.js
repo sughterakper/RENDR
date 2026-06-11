@@ -142,6 +142,7 @@
       }
     }
     if (!hasGSAP || reduceMotion) return;
+    if (!document.querySelector(".hero")) return; // inner pages use .page-hero
     const tl = gsap.timeline({ delay: 0.1 });
     tl.from(".hero-eyebrow", { opacity: 0, y: 20, duration: 0.6 }, 0.2)
       .from(".hero-tag", { opacity: 0, y: 20, duration: 0.6 }, "-=0.3")
