@@ -1,0 +1,22 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="RENDR">
+  <!-- corner coordinate marks -->
+  <g stroke="#ffffff" stroke-width="1" opacity="0.28">
+    <path d="M6 12 V6 H12" fill="none"/>
+    <path d="M88 6 H94 V12" fill="none"/>
+    <path d="M94 88 V94 H88" fill="none"/>
+    <path d="M12 94 H6 V88" fill="none"/>
+  </g>
+  <!-- viewport wire -->
+  <g stroke="#ffffff" stroke-width="0.75" opacity="0.07">
+    <line x1="50" y1="6" x2="50" y2="94"/>
+    <line x1="6" y1="50" x2="94" y2="50"/>
+  </g>
+  <!-- ring -->
+  <circle cx="50" cy="50" r="44" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <!-- kinetic R -->
+  <g fill="#ffffff" transform="skewX(-2) translate(1.6 0)">
+    <rect x="34" y="26" width="13" height="48" rx="0.5"/>
+    <path d="M46 26 A16 16 0 0 1 46 58 L46 49 A7 7 0 0 0 46 35 Z"/>
+    <polygon points="40,52 52,52 67,74 54,74"/>
+  </g>
+</svg>
